@@ -10,7 +10,7 @@ on:
 
 jobs:
   release:
-    runs-on: [self-hosted, linux, x64, generic]
+    runs-on: ubuntu-latest
     strategy:
       matrix:
         goos: [linux, darwin, windows]
